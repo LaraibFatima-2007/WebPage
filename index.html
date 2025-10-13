@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Eman</title>
+
+  
+
+  <style>
+    body {
+      background-color: #fdf9f3;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .birthday-card {
+      position: relative;
+      text-align: center;
+    }
+
+    /* ---------- Main Text ---------- */
+    .happy {
+      font-family: 'Pacifico', cursive;
+      font-size: 60px;
+      color: #000;
+      margin: 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .birthday {
+      font-family: 'Pacifico', cursive;
+      font-size: 72px;
+      color: #000;
+      margin: -5px 0 0 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .name {
+      font-family: 'Great Vibes', cursive;
+      font-size: 34px;
+      color: #000;
+      margin-top: 15px;
+      z-index: 2;
+      position: relative;
+    }
+
+    .wish {
+      font-family: 'Montserrat', sans-serif;
+      letter-spacing: 2px;
+      font-size: 15px;
+      color: #000;
+      margin-top: 10px;
+      z-index: 2;
+      position: relative;
+    }
+
+    /* ---------- Button Styling ---------- */
+    .music-btn {
+      margin-top: 40px;
+      padding: 14px 30px;
+      font-size: 16px;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #d1a73d;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .music-btn:hover {
+      background-color: #b48d31;
+      transform: scale(1.05);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    /* ---------- Party Hat ---------- */
+    .party-hat {
+      width: 0;
+      height: 0;
+      border-left: 20px solid transparent;
+      border-right: 20px solid transparent;
+      border-bottom: 45px solid #d1a73d;
+      position: absolute;
+      top: -20px;
+      left: calc(50% - 100px);
+      transform: rotate(-20deg);
+    }
+
+    
+
+    /* ---------- Balloon ---------- */
+    .balloon {
+      width: 70px;
+      height: 90px;
+      border: 2px solid black;
+      border-radius: 50%;
+      position: absolute;
+      top: -35px;
+      right: calc(50% - 180px);
+    }
+
+    .balloon .string {
+      width: 2px;
+      height: 60px;
+      background-color: black;
+      position: absolute;
+      bottom: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* ---------- Hearts ---------- */
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: #d1a73d;
+      transform: rotate(45deg);
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: #d1a73d;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: -10px;
+      top: 0;
+    }
+
+    .left-heart {
+      left: calc(50% - 190px);
+      top: 150px;
+    }
+
+    .right-heart {
+      right: calc(50% - 190px);
+      top: 150px;
+    }
+
+    
+    /* ---------- Small Heart Icon ---------- */
+    .birthday-card::after {
+      content: '♥';
+      font-size: 18px;
+      color: black;
+      position: absolute;
+      left: 49.5%;
+      bottom: -35px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="birthday-card">
+    <!-- Party Hat and Balloon -->
+    <div class="party-hat"></div>
+    <div class="balloon">
+      <div class="string"></div>
+    </div>
+
+    <!-- Text -->
+    <h1 class="happy">Happy</h1>
+    <h1 class="birthday">Birthday</h1>
+    <h2 class="name">Eman</h2>
+    <p class="wish">WISH YOU ALL THE BEST!</p>
+
+    <!-- Decorations -->
+
+    <div class="heart left-heart"></div>
+    <div class="heart right-heart"></div>
+   
+    <!-- Music Button -->
+    <button class="music-btn" onclick="playYouTube()">🎶 Play Song</button>
+  </div>
+
+  <script>
+    function playYouTube() {
+      const youtubeLink = "https://www.youtube.com/watch?v=8QF9hM1MQwc";
+      window.open(youtubeLink,"_blank");
+    }
+  </script>
+  </div>
+</body>
+</html>
